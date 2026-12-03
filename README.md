@@ -210,12 +210,6 @@ tools/                    enhance_photos.py · concept_shell.py (README images)
 
 See [CHANGELOG.md](CHANGELOG.md). The original 2025 report and slides (in French) are in [`docs/`](docs/).
 
-## Team
-
-**Ayoub Bourizk** · **Salaheddine Rhandour** · **Yassine Ammor** · **Mehdi Sedki**
-
-Supervisor: **Mr. Omar Bouazizi**, EMSI, academic year 2024–2025.
-
 ## License
 
 [MIT](LICENSE)
