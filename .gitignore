@@ -1,0 +1,30 @@
+# Large media (the demo video is >100 MB, too big for GitHub)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Arduino / PlatformIO build output
+build/
+*.hex
+*.elf
+*.bin
+.pio/
+.vscode/
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local tool data
+.remember/
+.claude/
+
+# Raw photos dropped into the root (copies live in docs/images/original)
+WhatsApp Image*
+
